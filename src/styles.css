@@ -1,0 +1,35 @@
+    :root{ --bg:#fff8f0; --card:#ffffff; --accent:#d97706; --muted:#6b7280 }
+*{box-sizing:border-box}
+body{font-family:Inter, system-ui, Arial, sans-serif;background:var(--bg);margin:0;color:#111}
+.app{min-height:100vh;display:flex;flex-direction:column}
+.header{background:linear-gradient(90deg,#ffdca8,#ffd6a5);display:flex;justify-content:space-between;align-items:center;padding:16px 24px;box-shadow:0 2px 6px rgba(0,0,0,0.06)}
+.logo{font-size:20px}
+.header-actions{display:flex;gap:8px}
+.container{display:flex;gap:20px;padding:20px;align-items:flex-start}
+.left{flex:1}
+.right{width:480px}
+.card{background:var(--card);padding:16px;border-radius:12px;margin-bottom:16px;box-shadow:0 4px 12px rgba(0,0,0,0.06)}
+.menu-grid{display:flex;gap:12px;flex-wrap:wrap}
+.menu-item{width:calc(50% - 6px);border-radius:8px;overflow:hidden;border:1px solid rgba(0,0,0,0.04);cursor:pointer}
+.menu-item img{width:100%;height:110px;object-fit:cover;display:block}
+.menu-item .menu-info{padding:8px}
+.menu-item.active{box-shadow:0 6px 18px rgba(0,0,0,0.08);transform:translateY(-4px)}
+.form label{display:block;margin-bottom:8px}
+.form input,.form textarea{width:100%;padding:8px;margin-top:6px;border-radius:8px;border:1px solid #eee}
+.form-row{display:flex;justify-content:space-between;align-items:center;margin-top:12px}
+.btn{background:var(--accent);color:#fff;border:none;padding:8px 12px;border-radius:8px;cursor:pointer}
+.btn.small{padding:6px 8px;font-size:13px}
+.btn.outline{background:transparent;color:var(--accent);border:1px solid var(--accent)}
+.list{list-style:none;padding:0;margin:0}
+.req{display:flex;justify-content:space-between;padding:8px 6px;border-bottom:1px dashed #f1f1f1}
+.req.approved{background:linear-gradient(90deg, rgba(200,255,200,0.4), transparent)}
+.muted{color:var(--muted);font-size:13px}
+.actions button{margin-left:6px}
+.footer{padding:12px 20px;background:transparent}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,0.4);display:flex;align-items:center;justify-content:center}
+.modal-card{width:720px;background:white;padding:18px;border-radius:12px;position:relative}
+.close{position:absolute;right:8px;top:8px;border:none;background:transparent;font-size:22px}
+.chart{display:flex;gap:12px;align-items:end}
+.chart-bar{display:flex;flex-direction:column;align-items:center;width:80px}
+.chart-bar .bar{width:48px;background:linear-gradient(180deg,#f59e0b,#f97316);border-radius:6px}
+.chart-bar .bar-label{font-size:12px;text-align:center;margin-top:6px}
